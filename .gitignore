@@ -1,0 +1,56 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.*
+
+# Local databases / vector stores
+server/data/processed/qdrant_local/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+cat >> .gitignore <<'EOF'
+
+# Python
+server/venv/
+__pycache__/
+*.pyc
+
+# Node
+client/node_modules/
+client/dist/
+
+# RAG generated data
+server/data/
+
+# Environment variables
+.env
+server/.env
+client/.env
+
+
+server/venv/
+server/data/
+client/node_modules/
+client/dist/
+.env
+server/.env
+client/.env
+__pycache__/
+*.pyc
